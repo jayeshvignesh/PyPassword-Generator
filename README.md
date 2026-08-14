@@ -1,4 +1,4 @@
-PyPassword Generator
+# PyPassword Generator
 
 This is a code that can generate a strong password for you
 
